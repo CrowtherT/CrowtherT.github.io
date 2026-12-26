@@ -1,0 +1,82 @@
+/* Shared by every page. Change a color, size or gap here and the whole site updates. */
+:root{color-scheme:light;--ink:#181818;--gray:#595959;--teal:#316570;--pale:#E1EFF2;--gap:24px;--section:96px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.5 "Open Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.big,.name{font-family:Montserrat,Arial,sans-serif;font-weight:700;line-height:1.2;text-wrap:balance}
+h1{font-size:56px}h2{font-size:36px}h3{font-size:20px}
+a{color:var(--teal)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+img{display:block;width:100%;height:auto}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr)}
+
+/* Side menu */
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--pale);padding:40px 24px;display:flex;flex-direction:column;gap:32px;font-size:15px}
+.name{font-size:20px;color:var(--ink);text-decoration:none}
+.side nav{display:grid;gap:2px}
+.side nav a,.side .links a{color:var(--ink);text-decoration:none;padding:8px 0}
+.side nav a:hover,.side .links a:hover{color:var(--teal);text-decoration:underline}
+.side nav b{padding:16px 0 4px;color:var(--gray);font-weight:400}
+.side nav [aria-current]{color:var(--teal);font-weight:700}
+.side .links{display:grid;margin-top:auto}
+.side .links .button{color:#fff;margin-bottom:8px;text-align:center;padding:10px}
+.button{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;padding:16px 24px}
+.button:hover{background:#244c54}
+.topbar{display:none}
+
+/* Page sections */
+.wrap{max-width:1044px;margin:0 auto;padding:0 32px}
+.band{background:var(--pale)}
+section{padding:calc(var(--section)/2) 0}
+section h2{margin-bottom:var(--gap)}
+.hero{padding-top:32px}
+.hero img{height:500px;object-fit:cover;object-position:50% 60%}
+.label,.skill{font-size:15px;font-weight:700;color:var(--teal)}
+.hero .label{margin:32px 0 12px}
+.hero h1{margin-bottom:16px}
+.text{max-width:640px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.four h3{margin-bottom:8px}
+.four p{font-size:16px}
+.summary{padding:40px 0}
+.two+.two,.text+.two,.wide+.text{margin-top:var(--gap)}
+.pair img{aspect-ratio:var(--shape);object-fit:contain;background:#eceef5}
+figcaption,.small{font-size:15px;color:var(--gray);margin-top:12px}
+.big{font-size:64px;color:var(--teal);white-space:nowrap}
+.skill{display:inline-block;background:var(--pale);padding:12px;margin-top:var(--gap)}
+.band .skill{background:#fff}
+.change{display:grid;grid-template-columns:1fr 96px 1fr;gap:var(--gap);align-items:center}
+.change figcaption{margin:0 0 12px;font-weight:700;color:var(--ink)}
+.views{background:#fff;padding:12px}
+.views p{font-size:14px;color:var(--gray)}
+.arrow{width:100%;fill:var(--teal);}
+.improve{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;margin:32px 0 0;padding-left:20px}
+.improve li::marker{color:var(--teal)}
+footer{padding:48px 0 96px}
+
+@media(max-width:1180px){.four{grid-template-columns:1fr 1fr}h1{font-size:44px}.big{font-size:48px}}
+@media(max-width:860px){
+  :root{--section:72px}
+  html{scroll-padding-top:80px}
+  body{font-size:16px}
+  h1{font-size:32px}h2{font-size:26px}h3{font-size:18px}.big{font-size:40px}
+  .label,.skill,figcaption,.small{font-size:14px}
+  .layout{display:block}.side{display:none}
+  .topbar{display:block;position:sticky;top:0;z-index:2;background:var(--pale)}
+  .topbar summary{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;cursor:pointer;list-style:none;min-height:52px}
+  .topbar summary::-webkit-details-marker{display:none}
+  .topbar summary span:last-child{color:var(--teal);font-weight:700}
+  .topbar nav{display:grid;padding:0 20px 16px}
+  .topbar nav a{padding:11px 0;color:var(--ink);text-decoration:none}
+  .topbar nav [aria-current]{color:var(--teal);font-weight:700}
+  .wrap{padding:0 20px}
+  .hero{padding-top:0}.hero .wrap:first-child{padding:0}
+  .hero img{height:auto;aspect-ratio:4/3}
+  .hero .label{margin-top:24px}
+  .two,.change,.improve{grid-template-columns:1fr}
+  .arrow{width:80px;margin:0 auto;transform:rotate(90deg)}
+}
+@media(max-width:480px){.four{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
