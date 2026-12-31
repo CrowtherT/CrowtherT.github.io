@@ -16,12 +16,13 @@ Each copy's name includes a code made from its original, so visitors never see a
 import glob, hashlib, io, os, re, shutil
 from PIL import Image
 
-WIDTHS = (640, 1100)      # smaller copies; the largest is the original width, up to MAX
+WIDTHS = (640, 1100, 1400)      # smaller copies; the largest is the original width, up to MAX
 MAX = 1960                # twice the 980 px content width, for high-resolution screens
 QUALITY = 90
-PHONE = "(max-width:860px) calc(100vw - 40px), "
-SIZES = {"hero": "(max-width:860px) 160vw, 1040px", "wide": PHONE + "980px",
-         "three": PHONE + "311px", "two": PHONE + "478px"}
+# Display sizes, set about 15% high: browsers round down when choosing a copy, which looks soft.
+PHONE = "(max-width:860px) 115vw, "
+SIZES = {"hero": "(max-width:860px) 175vw, 1250px", "wide": PHONE + "1150px",
+         "three": PHONE + "365px", "two": PHONE + "560px"}
 
 
 def convert(name, path):
