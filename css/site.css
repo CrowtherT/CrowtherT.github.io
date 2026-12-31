@@ -32,6 +32,7 @@ section{padding:calc(var(--section)/2) 0}
 section h2{margin-bottom:var(--gap)}
 .hero{padding-top:32px}
 .hero img{height:500px;object-fit:cover;object-position:50% 60%}
+.hero .cad{object-position:50% 50%}
 .label,.skill{font-size:15px;font-weight:700;color:var(--teal)}
 .hero .label{margin:32px 0 12px}
 .hero h1{margin-bottom:16px}
@@ -41,7 +42,7 @@ section h2{margin-bottom:var(--gap)}
 .four h3{margin-bottom:8px}
 .four p{font-size:16px}
 .summary{padding:40px 0}
-.two+.two,.text+.two,.wide+.text{margin-top:var(--gap)}
+.two+.two,.text+.two,.wide+.text,.after{margin-top:var(--gap)}
 .pair img{aspect-ratio:var(--shape);object-fit:contain;background:#eceef5}
 figcaption,.small{font-size:15px;color:var(--gray);margin-top:12px}
 .big{font-size:64px;color:var(--teal);white-space:nowrap}
@@ -53,6 +54,7 @@ figcaption,.small{font-size:15px;color:var(--gray);margin-top:12px}
 .views p{font-size:14px;color:var(--gray)}
 .arrow{width:100%;fill:var(--teal);}
 .improve{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;margin:32px 0 0;padding-left:20px}
+h2+.improve{margin-top:0}
 .improve li::marker{color:var(--teal)}
 footer{padding:48px 0 96px}
 
@@ -74,6 +76,7 @@ footer{padding:48px 0 96px}
   .wrap{padding:0 20px}
   .hero{padding-top:0}.hero .wrap:first-child{padding:0}
   .hero img{height:auto;aspect-ratio:4/3}
+  .hero .cad{aspect-ratio:23/10}
   .hero .label{margin-top:24px}
   .two,.change,.improve{grid-template-columns:1fr}
   .arrow{width:80px;margin:0 auto;transform:rotate(90deg)}

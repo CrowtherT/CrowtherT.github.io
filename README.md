@@ -4,5 +4,6 @@ Live site: https://crowthert.github.io
 
 - `index.html`: home page (for now, it forwards to the chassis page)
 - `ner-chassis-design/`: chassis design page
+- `ner-chassis-manufacturing/`: chassis manufacturing page
 - `css/site.css`: fonts, colors and layout shared by every page
 - `images/`: images for all pages

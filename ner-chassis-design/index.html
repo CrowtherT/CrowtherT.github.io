@@ -6,7 +6,7 @@
 <meta name="description" content="Chassis design for Northeastern Electric Racing: 25% lighter and designed for a 20g front impact.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap">
-<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/site.css?v=2">
 </head>
 <body>
 <details class="topbar">
@@ -14,7 +14,7 @@
   <nav aria-label="Main">
     <a href="https://tcrowthertmc.wixsite.com/portfolio">About Me</a>
     <a href="#top" aria-current="page">NER Chassis Design</a>
-    <a href="https://tcrowthertmc.wixsite.com/portfolio/ner-chassis-manufacturing">NER Chassis Manufacturing</a>
+    <a href="../ner-chassis-manufacturing/">NER Chassis Manufacturing</a>
     <a href="https://da0eed0a-312e-4016-aac8-7d12a83551f8.filesusr.com/ugd/35f9d1_ed1c23906e5f4103a65d2b596c199b21.pdf">Resume</a>
     <a href="https://www.linkedin.com/in/tom-m-crowther/">LinkedIn</a>
     <a href="mailto:tcrowther.tmc@gmail.com">tcrowther.tmc@gmail.com</a>
@@ -28,7 +28,7 @@
     <a href="https://tcrowthertmc.wixsite.com/portfolio">About Me</a>
     <b>Projects</b>
     <a href="#top" aria-current="page">NER Chassis Design</a>
-    <a href="https://tcrowthertmc.wixsite.com/portfolio/ner-chassis-manufacturing">NER Chassis Manufacturing</a>
+    <a href="../ner-chassis-manufacturing/">NER Chassis Manufacturing</a>
     <b>On this page</b>
     <a href="#integration">Integration</a>
     <a href="#weight">Weight</a>
@@ -45,7 +45,7 @@
 
 <main>
 <section class="hero">
-  <div class="wrap"><img src="../images/chassis-in-welding-jig.jpg" alt="Steel tube race car chassis held in its welding jig"></div>
+  <div class="wrap"><img class="cad" src="../images/final-design-side-cad.jpg" alt="CAD side view of the final chassis design"></div>
   <div class="wrap">
     <p class="label">Northeastern Electric Racing, 2024 competition season</p>
     <h1>25% lighter. Designed for a 20g front impact.</h1>
@@ -67,7 +67,7 @@
     <figure><img src="../images/suspension-after.jpg" alt="Front view of the chassis after the suspension change, with a wider frame"><figcaption>After the suspension change</figcaption></figure>
   </div>
   <div class="two">
-    <figure><img src="../images/differential-in-rear-frame.jpg" alt="Differential mounted inside the rear of the chassis"><figcaption>Differential mounted inside the rear frame</figcaption></figure>
+    <figure><img src="../images/differential-in-rear-frame.jpg" alt="Differential mounted inside the rear of the chassis"><figcaption>Differential in the rear frame</figcaption></figure>
     <p>A late suspension redesign moved the mounting points and affected the entire frame. I reworked the geometry while keeping room for the batteries and differential. I also made the drivetrain fit without lengthening the wheelbase.</p>
   </div>
   <p class="skill">Cross-team integration → suspension, battery, and drivetrain packaging</p>
@@ -89,14 +89,13 @@
     <figure><img src="../images/fea-first-design.jpg" alt="Stress plot of the first chassis design in a 20g front impact simulation"><figcaption>First design: factor of safety 0.87</figcaption></figure>
     <figure><img src="../images/fea-final-design.jpg" alt="Factor of safety plot of the final chassis design in a 20g front impact simulation"><figcaption>Final design: factor of safety 1.2</figcaption></figure>
   </div>
-  <p class="skill">FEA → 20g front impact, compared with yield strength</p>
+  <p class="skill">FEA → 20g front impact simulation</p>
 </div></section>
 
 <section id="result"><div class="wrap">
   <h2>From CAD to a welded frame</h2>
   <img class="wide" src="../images/tom-in-welded-chassis.jpg" alt="Tom sitting inside the finished welded chassis">
   <p class="text">I led a team-wide final design review with 30 to 40 engineering students, closed the action items, and locked the design for build.</p>
-  <p class="skill">Design reviews → two team-wide reviews</p>
 </div></section>
 
 <section id="changes" class="band"><div class="wrap">
@@ -112,7 +111,7 @@
       <div class="views"><p>Side</p><img src="../images/final-side.svg" alt="Side view of the final chassis design, with a reworked rear frame and new diagonal tubes"><p>Top</p><img src="../images/final-top.svg" alt="Top view of the final chassis design"></div>
     </figure>
   </div>
-  <p class="small">Redrawn from the CAD views, not to the same scale</p>
+  <p class="small">Redrawn from CAD, not to scale</p>
   <ul class="improve">
     <li>Cut weight 25% from the previous car</li>
     <li>Redirected crash load and reinforced critical tubes to increase strength by 38%</li>
@@ -122,7 +121,7 @@
   </ul>
 </div></section>
 
-<footer><div class="wrap"><a class="button" href="https://tcrowthertmc.wixsite.com/portfolio/ner-chassis-manufacturing">Next project: Chassis Manufacturing →</a></div></footer>
+<footer><div class="wrap"><a class="button" href="../ner-chassis-manufacturing/">Next project: Chassis Manufacturing →</a></div></footer>
 </main>
 </div>
 </body>
