@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sonos Junction Box Adapter | Tom Crowther</title>
+<meta name="description" content="Mechanical design of the Sonos Era 100 Pro Junction Box Adapter, from first concept to first tool release.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="../css/site.css?v=2">
+<style>
+/* This page only */
+.hero img{height:auto;aspect-ratio:auto}
+.pair img{background:#fff}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+.three h3{margin:0 0 8px}
+.three img+h3{margin-top:16px}
+.three p{font-size:16px}
+.text+.three,.three+.text,.two+.three,.small+.two{margin-top:var(--gap)}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--gap)}
+.skills .skill{margin:0}
+.owned{margin-top:48px}
+.dark img{background:#2e2e2e}
+.black img{background:#000}
+.story{display:grid;gap:var(--gap);align-content:start}
+.story h3,#structure h3{margin-bottom:8px}
+@media(max-width:860px){.three{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<details class="topbar">
+  <summary><span class="name">Tom Crowther</span><span>Menu</span></summary>
+  <nav aria-label="Main">
+    <a href="https://tcrowthertmc.wixsite.com/portfolio">About Me</a>
+    <a href="#top" aria-current="page">Sonos Junction Box Adapter</a>
+    <a href="../ner-chassis-design/">NER Chassis Design</a>
+    <a href="../ner-chassis-manufacturing/">NER Chassis Manufacturing</a>
+    <a href="https://da0eed0a-312e-4016-aac8-7d12a83551f8.filesusr.com/ugd/35f9d1_ed1c23906e5f4103a65d2b596c199b21.pdf">Resume</a>
+    <a href="https://www.linkedin.com/in/tom-m-crowther/">LinkedIn</a>
+    <a href="mailto:tcrowther.tmc@gmail.com">tcrowther.tmc@gmail.com</a>
+  </nav>
+</details>
+
+<div class="layout" id="top">
+<aside class="side">
+  <a class="name" href="https://tcrowthertmc.wixsite.com/portfolio">Tom Crowther</a>
+  <nav aria-label="Main">
+    <a href="https://tcrowthertmc.wixsite.com/portfolio">About Me</a>
+    <b>Projects</b>
+    <a href="#top" aria-current="page">Sonos Junction Box Adapter</a>
+    <a href="../ner-chassis-design/">NER Chassis Design</a>
+    <a href="../ner-chassis-manufacturing/">NER Chassis Manufacturing</a>
+    <b>On this page</b>
+    <a href="#funding">Idea to funding</a>
+    <a href="#attachment">Hidden attachment</a>
+    <a href="#structure">Structure</a>
+    <a href="#also">Also solved</a>
+    <a href="#lessons">Lessons learned</a>
+    <a href="#result">Result</a>
+  </nav>
+  <div class="links">
+    <a class="button" href="https://da0eed0a-312e-4016-aac8-7d12a83551f8.filesusr.com/ugd/35f9d1_ed1c23906e5f4103a65d2b596c199b21.pdf">Resume</a>
+    <a href="https://www.linkedin.com/in/tom-m-crowther/">LinkedIn</a>
+    <a href="mailto:tcrowther.tmc@gmail.com">tcrowther.tmc@gmail.com</a>
+  </div>
+</aside>
+
+<main>
+<section class="hero">
+  <div class="wrap"><img src="../images/adapter-exploded-and-installed.png" alt="Junction box adapter parts spread out in order, next to an Era 100 Pro speaker mounted on a wall with the adapter"></div>
+  <div class="wrap">
+    <p class="label">Sonos, Era 100 Pro Junction Box Adapter</p>
+    <h1>Designed from scratch. Forecast to bring in $4M a year.</h1>
+    <p class="text">As the sole mechanical engineer in early development, I took this Sonos accessory from first concept to first tool release and pitched it to leadership for funding.</p>
+  </div>
+</section>
+
+<div class="band summary"><div class="wrap four">
+  <div><h3>Problem</h3><p>Installers needed to mount the Era 100 Pro directly to a junction box, where the cable comes out of the wall.</p></div>
+  <div><h3>Role</h3><p>Sole mechanical engineer in early development. I designed both main parts and specified the screws.</p></div>
+  <div><h3>Tools</h3><p>NX CAD, FEA, tolerance analysis, and 3D-printed prototypes</p></div>
+  <div><h3>Outcome</h3><p>Funded after one presentation. Launched June 2026, with about $4M a year in forecast revenue.</p></div>
+</div></div>
+
+<section id="funding"><div class="wrap">
+  <h2>From a request to a funded product</h2>
+  <div class="two pair" style="--shape:4/3">
+    <figure><img src="../images/prototype-iterations.jpg" alt="Six wall plate prototypes and five cover prototypes laid out in order on a wooden table"><figcaption>Wall plate and cover prototypes</figcaption></figure>
+    <figure><img src="../images/installation-test.png" alt="Installers attaching a speaker and prototype cover to a mock wall with a junction box"><figcaption>Installers testing a prototype on a mock wall</figcaption></figure>
+  </div>
+  <div class="two">
+    <p>Executives wanted a way to mount the speaker to a junction box. I originated the concept, then refined it through prototypes and feedback from installers.</p>
+    <p>Our team presented the design, packaging, target pricing, projected sales, and schedule. We had reviewed each part with its stakeholders beforehand, and leadership approved all of it the first time.</p>
+  </div>
+  <p class="skill">Leadership communication → full program approved in one presentation</p>
+</div></section>
+
+<section id="attachment" class="band"><div class="wrap">
+  <h2>No visible screws</h2>
+  <p class="text">The cover had to look clean on the wall and still come off for service. I designed snaps that hold it in place and ribs that keep it aligned, all hidden inside one molded part.</p>
+  <div class="two pair" style="--shape:1/1">
+    <figure><img src="../images/cover-front.svg" alt="CAD view of the smooth front of the square cover, with a round opening for the speaker mount"><figcaption>Outside: one clean, paintable surface</figcaption></figure>
+    <figure><img src="../images/cover-inside.svg" alt="CAD view of the inside of the cover, showing small snaps and ribs around the edges"><figcaption>Inside: snaps and ribs around the edges</figcaption></figure>
+  </div>
+  <div class="two pair" style="--shape:4/3">
+    <figure><img src="../images/alignment-rib.svg" alt="Close-up CAD view of one alignment rib on the inside edge of the cover"><figcaption>Alignment rib: centers the cover on the wall plate</figcaption></figure>
+    <figure><img src="../images/tolerance-prototype.jpg" alt="White 3D-printed cover prototype labeled 1 mm Wide and Min Engagement"><figcaption>Prototype printed at the minimum snap engagement</figcaption></figure>
+  </div>
+  <div class="two">
+    <p>I 3D-printed covers at both ends of the tolerance range to check the fit. Then I accepted a slightly larger gap around the center opening, because it made the snaps engage much more consistently.</p>
+    <p>I placed the mold’s parting line inside the cover, where it can’t be seen, and replaced foam with molded ribs to remove a part. Industrial Design approved the final look.</p>
+  </div>
+  <div class="skills">
+    <p class="skill">Tolerance analysis → fit checked at minimum and maximum engagement</p>
+    <p class="skill">Injection molding DFM → hidden parting line, ribs instead of foam</p>
+    <p class="skill">Working with industrial designers → hidden attachment, approved appearance</p>
+  </div>
+</div></section>
+
+<section id="structure"><div class="wrap">
+  <h2>A 1 mm steel plate that carries the speaker</h2>
+  <p class="text">The speaker hangs away from the wall, so its weight pulls down on the plate and twists it. I compared three options in FEA. Molded plastic came close to its yield strength. SECC, a zinc-coated steel, left plenty of margin even at 1 mm.</p>
+  <div class="three pair dark" style="--shape:3/2">
+    <figure><img src="../images/fea-molded.png" alt="Stress plot of the molded plastic plate, with a maximum of about 50 MPa"><figcaption>Molded plastic: about 50 MPa peak, 60 MPa yield</figcaption></figure>
+    <figure><img src="../images/fea-1-2-mm.png" alt="Stress plot of the 1.2 mm SECC steel plate, with a maximum of about 50 MPa"><figcaption>1.2 mm SECC steel: about 50 MPa peak, 200 MPa yield</figcaption></figure>
+    <figure><img src="../images/fea-1-mm.png" alt="Stress plot of the 1 mm SECC steel plate, with a maximum of about 70 MPa"><figcaption><b>Chosen:</b> 1 mm SECC steel, about 70 MPa peak, 200 MPa yield</figcaption></figure>
+  </div>
+  <p class="small">Peak stress from FEA. SECC yield strength is a typical published value. All values are rounded.</p>
+  <div class="two">
+    <div><h3>Why 1 mm</h3><p>Peak stress stayed at about one third of the steel’s yield strength, with about 17% less material than 1.2 mm.</p></div>
+    <div><h3>Why SECC</h3><p>The adapter is only used indoors, where it sees light humidity at most. SECC was the cheapest steel that met our environmental requirements.</p></div>
+  </div>
+  <div class="skills">
+    <p class="skill">Structural analysis → load case and FEA of three options</p>
+    <p class="skill">Sheet metal DFM → one 1 mm SECC plate for four junction box types</p>
+  </div>
+</div></section>
+
+<section id="also" class="band"><div class="wrap">
+  <h2>Also solved</h2>
+  <div class="three pair" style="--shape:4/3">
+    <div><img src="../images/wall-plate-front.png" alt="Front CAD view of the wall plate, showing its pattern of slots and key holes"><h3>Fits worldwide</h3><p>One plate fits four junction box types used across the US, Europe, Australia, and much of Asia.</p></div>
+    <div><img src="../images/pry-gap.svg" alt="Close-up CAD view of the small pry gap in the edge of the cover"><h3>Easy to service</h3><p>A small gap lets a standard screwdriver release the cover. No special tool is needed.</p></div>
+    <div><img src="../images/wall-plate.png" alt="Angled CAD view of the formed SECC steel wall plate"><h3>Affordable to make</h3><p>Formed SECC sheet metal costs an estimated 60–80% less than a machined plate, based on typical industry pricing.</p></div>
+  </div>
+</div></section>
+
+<section id="lessons"><div class="wrap">
+  <h2>Leaving room to adjust</h2>
+  <div class="two pair" style="--shape:1/1">
+    <figure><img src="../images/snap.svg" alt="Close-up CAD view of one small snap on the inside edge of the cover"><figcaption>One of the snaps, drawn small on purpose</figcaption></figure>
+    <div class="story"><div><h3>The plan</h3><p>Snap fits are hard to get exactly right before the first molded parts. I drew the snaps small because it’s far easier to cut a mold to add plastic than to take plastic away. That left room to tune the fit at low cost.</p></div>
+    <div><h3>What happened</h3><p>My 3D-printed prototypes proved the fit, but couldn’t show molded strength. The first molded snaps were too thin and broke, so the engineer who took over the project thickened them. Because I had left room, that only took a cut to the existing mold, not a new one.</p></div>
+    <div><h3>What I learned</h3><p>A prototype only answers the question it was built for. Next time, I’d compare the cost of a low-cost prototype mold with machined snaps, then run the snaps through a mechanical cycling test before releasing the tool.</p></div></div>
+  </div>
+</div></section>
+
+<section id="result" class="band"><div class="wrap">
+  <h2>On the market</h2>
+  <div class="two pair black" style="--shape:1/1">
+    <figure><img src="../images/installed-on-junction-box.png" alt="Diagram of the wall plate lining up with a junction box in a wall, with the cable running through its center"><figcaption>The plate mounts to the junction box, and the cable runs through its center</figcaption></figure>
+    <div>
+      <p class="big">$4M a year</p><p class="small">Approximate forecast revenue, not actual sales</p>
+      <p class="after">The adapter launched in June 2026 and is sold through Sonos installation partners.</p>
+      <h3 class="owned">What I owned</h3>
+      <ul>
+        <li>Original concept</li>
+        <li>Mechanical design of both main parts</li>
+        <li>Junction box and compliance research</li>
+        <li>Design reviews</li>
+        <li>Drawings for the first tool release</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><a class="button" href="../ner-chassis-design/">Next project: Chassis Design →</a></div></footer>
+</main>
+</div>
+</body>
+</html>
