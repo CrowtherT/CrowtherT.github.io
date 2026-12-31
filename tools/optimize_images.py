@@ -10,9 +10,10 @@ For a new page:
 It converts each picture to WebP in several widths, never larger than the original,
 and updates the page so that browsers pick the right width, load the top image first,
 load the others on scroll, and reserve space for each one. SVG drawings stay as they are.
-Safe to run again: finished images and tags are left alone.
+To replace a picture, put the new file in originals/ under the same name and run this again.
+Each copy's name includes a code made from its original, so visitors never see an old version.
 """
-import glob, io, os, re, shutil
+import glob, hashlib, io, os, re, shutil
 from PIL import Image
 
 WIDTHS = (640, 1100)      # smaller copies; the largest is the original width, up to MAX
@@ -25,6 +26,7 @@ SIZES = {"hero": "(max-width:860px) 160vw, 1040px", "wide": PHONE + "980px",
 
 def convert(name, path):
     """Write the WebP copies and return [(width, file)], width, height."""
+    code = hashlib.sha1(open(path, "rb").read()).hexdigest()[:6]
     im = Image.open(path)
     alpha = im.convert("RGBA").getextrema()[3][0] < 255
     im = im.convert("RGBA" if alpha else "RGB")
@@ -32,8 +34,8 @@ def convert(name, path):
     top = min(w, MAX)
     out = []
     for size in [x for x in WIDTHS if x < top * 0.9] + [top]:
-        file = f"images/{name}-{size}.webp"
-        if not os.path.exists(file) or os.path.getmtime(file) < os.path.getmtime(path):
+        file = f"images/{name}.{code}-{size}.webp"
+        if not os.path.exists(file):
             r = im if size == w else im.resize((size, round(h * size / w)), Image.LANCZOS)
             lossy, exact = io.BytesIO(), io.BytesIO()
             r.save(lossy, "WEBP", quality=QUALITY, method=6)
@@ -64,14 +66,13 @@ def main():
         def fix(m):
             tag, before = m.group(0), html[:m.start()]
             top, first[0] = first[0], False
-            if "width=" in tag:
-                return tag
+            tag = re.sub(r' (srcset|sizes|width|height|loading|decoding|fetchpriority)="[^"]*"', "", tag)
             src = re.search(r'src="\.\./images/([^"?]+)[^"]*"', tag)
             name, ext = os.path.splitext(src.group(1))
             if ext == ".svg":
                 size, new = svg_size("images/" + src.group(1)), src.group(0)
             else:
-                files, w, h = made[name]
+                files, w, h = made[name.split(".")[0]]
                 size = (w, h)
                 box = re.findall(r'<(?:div|section)[^>]*class="(two|three|hero)\b', before)
                 kind = "hero" if top else "wide" if 'class="wide"' in tag else box[-1] if box else "two"
@@ -88,6 +89,11 @@ def main():
         if new != html:
             open(page, "w").write(new)
             print("updated", page)
+
+    # remove copies of pictures that were replaced or deleted
+    keep = {f for files, _, _ in made.values() for _, f in files}
+    for old in set(glob.glob("images/*.webp")) - keep:
+        os.remove(old)
 
 
 if __name__ == "__main__":
